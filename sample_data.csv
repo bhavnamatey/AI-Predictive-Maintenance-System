@@ -1,0 +1,7 @@
+
+Machine_ID,Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min]
+M001,L,300,310,1500,40,100
+M002,M,303,312,1300,60,200
+M003,H,298,308,1600,35,80
+M004,L,305,315,1200,65,250
+M005,M,299,309,1400,50,150
